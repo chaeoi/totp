@@ -1,4 +1,4 @@
-import { InputError } from "./totp.mjs";
+import { InputError } from "./totp.js";
 
 export async function readImage(file) {
   if (file.type && !file.type.startsWith("image/")) {

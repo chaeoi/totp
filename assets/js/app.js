@@ -1,5 +1,5 @@
-import { generateCode, InputError, makeAuthenticator, parseInput } from "./totp.mjs";
-import { readClipboard, readImage } from "./qr.mjs";
+import { generateCode, InputError, makeAuthenticator, parseInput } from "./totp.js";
+import { readClipboard, readImage } from "./qr.js";
 
 const byId = (id) => document.getElementById(id);
 const form = byId("secret-form");
